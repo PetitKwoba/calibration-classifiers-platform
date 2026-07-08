@@ -1,0 +1,16 @@
+# Generated experiment reports
+/output/
+/.data/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/coverage/
+/frontend/playwright-report/
+/frontend/test-results/
+
+# School submission documents
+/docs/*.docx
+
+# Common Lisp compiler artifacts
+*.fasl
+*.fsl
+*.dx64fsl
